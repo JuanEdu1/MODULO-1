@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sistema de Reservas para Hoteles</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!-- Si no lo usas, puedes quitarlo -->
+</head>
+<body>
+  <section class="hero">
+    <header class="site-header">
+      <h1>HOTEL VILLACENTRO</h1>
+      <h2>Reserva tu habitación</h2>
+	  <h4>LAS MEJORES HABITACIONES DE RESTREPO</h4>
+    </header>
+
+    <!-- Formulario de reserva -->
+    <section id="formulario" class="card">
+      <form>
+        <label for="nombre">Nombre Completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+        <label for="correo">Correo Electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="tunombre@correo.com" required>
+
+        <div class="grid">
+          <div>
+            <label for="checkin">Check-in</label>
+            <input type="date" id="checkin" name="checkin" required>
+          </div>
+          <div>
+            <label for="checkout">Check-out</label>
+            <input type="date" id="checkout" name="checkout" required>
+          </div>
+        </div>
+
+        <label for="habitacion">Tipo de Habitación</label>
+        <select id="habitacion" name="habitacion">
+          <option value="simple">Hab. Simple</option>
+          <option value="doble">Hab. Doble</option>
+          <option value="suite">Suite</option>
+        </select>
+
+        <button type="submit" class="btn-primario">Reservar ahora</button>
+      </form>
+      <p class="nota-legal">Al reservar aceptas nuestros Términos y Política de privacidad.</p>
+    </section>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2025 Sistema de Reservas HOTEL VILLACENTRO</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Reservas para Hoteles</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Enlace a CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!-- Librería para gráficos -->
+</head>
+<body>
+    <header>
+        <h1>Reserva tu habitación</h1>
+    </header>
+
+    <!-- Formulario de reserva -->
+    <section id="formulario">
+        <form>
+            <label for="nombre">Nombre Completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">Correo Electrónico:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="checkin">Fecha de Check-in:</label>
+            <input type="date" id="checkin" name="checkin" required>
+
+            <label for="checkout">Fecha de Check-out:</label>
+            <input type="date" id="checkout" name="checkout" required>
+
+            <label for="habitacion">Tipo de Habitación:</label>
+            <select id="habitacion" name="habitacion">
+                <option value="simple">Habitación Simple</option>
+                <option value="doble">Habitación Doble</option>
+                <option value="suite">Suite</option>
+            </select>
+
+            <button type="submit">Reservar</button>
+        </form>
+    </section>
+
+    <!-- Gráfico de disponibilidad de habitaciones -->
+    <section id="grafico">
+        <canvas id="habitacionesDisponibles"></canvas>
+    </section>
+
+    <footer>
+        <p>© 2025 Sistema de Reservas Hotel XYZ</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- Enlace a JavaScript -->
+</body>
+</html>
